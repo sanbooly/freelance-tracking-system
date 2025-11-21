@@ -3,9 +3,9 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/10.13.1/fireba
 import { getFirestore } from "https://www.gstatic.com/firebasejs/10.13.1/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_AUTH_DOMAIN",
-  projectId: "YOUR_PROJECT_ID",
+  apiKey: "AIzaSyAQvPScPCXbk787NQU4A9fu5J9R1ugGUmA",
+  authDomain: "fts-25-bd2ca.firebaseapp.com",
+  projectId: "fts-25-bd2ca",
 };
 
 const app = initializeApp(firebaseConfig);
